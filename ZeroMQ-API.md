@@ -12,7 +12,7 @@ ZeroMQ communicates in raw bytes, so keeping our messages structured and simple 
 ### Example Request Message
 ```json
 {
-  "type": "actuator.set",
+  "action": "actuator.set",
   "cea-addr": "farm.env1.thermostat1", // This is the address within the farm to get to the desired target object
   "payload": [23,'C'] // Setpoint that is understood by setter function
 }
