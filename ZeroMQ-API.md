@@ -1,5 +1,5 @@
 # Overview
-cea-os has a ZeroMQ API. It uses protobuf serialized messages for compatibility across platforms. Over time, this API will be the preferred method for communication between external networked sensors/actuators and cea-os.
+cea-os has a ZeroMQ API. It uses json serialized messages for compatibility across platforms. Over time, this API will be the preferred method for communication between external networked sensors/actuators and cea-os.
 You can use this API to:
   - [ ] Get sensor values
   - [ ] Set actuator positions
